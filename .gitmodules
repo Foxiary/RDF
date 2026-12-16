@@ -1,0 +1,3 @@
+[submodule "engines/otomate"]
+	path = engines/otomate
+	url = https://github.com/Foxiary/VE-ES.git
